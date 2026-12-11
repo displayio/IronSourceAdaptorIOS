@@ -2,6 +2,11 @@
 
 Display.io custom adapter for Unity LevelPlay (ironSource), iOS.
 
+## 4.8.4
+
+### Changed
+- The adapter reports the DIO SDK version as its own version (it was a hard-coded constant), like the other Display.io adapters. Published together with DIOSDK 4.8.4.
+
 ## 4.8.3
 
 ### Changed

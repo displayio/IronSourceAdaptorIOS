@@ -16,8 +16,8 @@ ships and what changes here matter. It implements IronSource's custom-adapter pr
 (`ISBaseNetworkAdapter`, `ISBaseBanner`, `ISBaseInterstitial`, `ISBaseRewardedVideo`) and drives
 `DIOSDK` placements underneath.
 
-- `ISDIOCustomAdapter.{h,m}` — network adapter registration / init. `adapterVersion` is the
-  adapter's own version (`kDIOAdapterVersion`, e.g. `4.8.3`; bump it with every release), `networkSDKVersion` is DIOSDK's.
+- `ISDIOCustomAdapter.{h,m}` — network adapter registration / init. `adapterVersion` and
+  `networkSDKVersion` both return the DIOSDK version (`getSDKVersion`): the adapter version always equals the SDK version, nothing to bump.
 - `ISDIOCustomInterstitial.{h,m}` — interstitial: loads a `DIOInterstitialPlacement` ad and
   maps DIO ad events to the IronSource `ISInterstitialAdDelegate`. `adDidClose` is sent only on
   `DIOAdEventOnClosed`, never on `OnAdCompleted` (completion only sends `adDidEnd`, once).
