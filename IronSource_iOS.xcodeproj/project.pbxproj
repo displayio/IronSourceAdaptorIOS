@@ -7,7 +7,24 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		011FB5ECAFC545C5EB841930 /* ISDIOCustomInterstitial.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60D92BAD7BA500962F6D /* ISDIOCustomInterstitial.m */; };
+		078757C7790DA19BEE27825E /* BannerAdDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60D12BAD778600962F6D /* BannerAdDelegate.m */; };
+		0A76D04C07BC815E0CBC64F5 /* FeedViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60DF2BADB19B00962F6D /* FeedViewController.m */; };
+		0D2D995D3B3D8CA56171787E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 755B06501B33559A67F86B65 /* Foundation.framework */; };
+		17EC3FCDB8EF988C01B23AA1 /* UnityMediationSDK in Frameworks */ = {isa = PBXBuildFile; productRef = B6D825A8346A6F88440F179C /* UnityMediationSDK */; };
+		31CC539FD3AE346E99B2B365 /* DIOSDK-WithoutFBAudienceNetwork in Frameworks */ = {isa = PBXBuildFile; productRef = AEC01EC738E7C8DA950D1281 /* DIOSDK-WithoutFBAudienceNetwork */; };
+		42AA2C71F91024C000F5897D /* ISDIOCustomBanner.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60DC2BAD7BBD00962F6D /* ISDIOCustomBanner.m */; };
+		59A24EBD166919783BDD48D5 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60BC2BAC626A00962F6D /* ViewController.m */; };
 		6B731D97DE5293F66AD40603 /* ISDIOCustomRewardedVideo.m in Sources */ = {isa = PBXBuildFile; fileRef = 47CBD27A1BE9E5155A5AFA42 /* ISDIOCustomRewardedVideo.m */; };
+		81F16AFDD6402576D5CB7E4D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60B62BAC626A00962F6D /* AppDelegate.m */; };
+		96E316C0D1FEBE1EF292EC92 /* InterstitialAdDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60CE2BAD778600962F6D /* InterstitialAdDelegate.m */; };
+		9863D4C8069C1B9A6D8DA21F /* ISDIOCustomRewardedVideo.m in Sources */ = {isa = PBXBuildFile; fileRef = 47CBD27A1BE9E5155A5AFA42 /* ISDIOCustomRewardedVideo.m */; };
+		99F92604D3840660A1EF66F3 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DBBF60C32BAC626C00962F6D /* LaunchScreen.storyboard */; };
+		A389947FB6B513B7261BECC1 /* DIOSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 68E62B8DC6B2C6963FECBEBD /* DIOSDK */; };
+		B2E34248838ACD214913F8E0 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60C72BAC626C00962F6D /* main.m */; };
+		BE70006A0EEDBDAAB18C7ECF /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60B92BAC626A00962F6D /* SceneDelegate.m */; };
+		C45292DAC8A61BF159D0FECD /* UnityMediationSDK in Frameworks */ = {isa = PBXBuildFile; productRef = DBEF3D082F5AB0FB51B06E54 /* UnityMediationSDK */; };
+		C5DBCA3B0FBF90287218FDA4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DBBF60C12BAC626C00962F6D /* Assets.xcassets */; };
 		DBBF60B72BAC626A00962F6D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60B62BAC626A00962F6D /* AppDelegate.m */; };
 		DBBF60BA2BAC626A00962F6D /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60B92BAC626A00962F6D /* SceneDelegate.m */; };
 		DBBF60BD2BAC626A00962F6D /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60BC2BAC626A00962F6D /* ViewController.m */; };
@@ -21,15 +38,15 @@
 		DBBF60DA2BAD7BA500962F6D /* ISDIOCustomInterstitial.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60D92BAD7BA500962F6D /* ISDIOCustomInterstitial.m */; };
 		DBBF60DD2BAD7BBD00962F6D /* ISDIOCustomBanner.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60DC2BAD7BBD00962F6D /* ISDIOCustomBanner.m */; };
 		DBBF60E02BADB19B00962F6D /* FeedViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60DF2BADB19B00962F6D /* FeedViewController.m */; };
-		E5A64EEB5168FB5457A4C3AE /* Pods_IronSource_iOS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AAB0A4D980420ACA33C2E42D /* Pods_IronSource_iOS.framework */; };
+		F43A72ABD95B2012E9BCF733 /* ISDIOCustomAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = DBBF60D62BAD7B8000962F6D /* ISDIOCustomAdapter.m */; };
+		FB79617762033FE36C8186A8 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DBBF60BE2BAC626A00962F6D /* Main.storyboard */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		34A563C9B6793BB852EF1848 /* ISDIOCustomRewardedVideo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = ISDIOCustomRewardedVideo.h; sourceTree = "<group>"; };
 		47CBD27A1BE9E5155A5AFA42 /* ISDIOCustomRewardedVideo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = ISDIOCustomRewardedVideo.m; sourceTree = "<group>"; };
-		93FC3FD529FF69BEB44C083E /* Pods-IronSource_iOS.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IronSource_iOS.release.xcconfig"; path = "Target Support Files/Pods-IronSource_iOS/Pods-IronSource_iOS.release.xcconfig"; sourceTree = "<group>"; };
-		AAB0A4D980420ACA33C2E42D /* Pods_IronSource_iOS.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_IronSource_iOS.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		B99E71EE09D94692C1C713BF /* Pods-IronSource_iOS.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IronSource_iOS.debug.xcconfig"; path = "Target Support Files/Pods-IronSource_iOS/Pods-IronSource_iOS.debug.xcconfig"; sourceTree = "<group>"; };
+		755B06501B33559A67F86B65 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		D5D0B509BF5A491C6D8F40AC /* IronSource_iOS-NoFAN.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "IronSource_iOS-NoFAN.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		DBBF60B22BAC626A00962F6D /* IronSource_iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IronSource_iOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DBBF60B52BAC626A00962F6D /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		DBBF60B62BAC626A00962F6D /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -61,7 +78,18 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E5A64EEB5168FB5457A4C3AE /* Pods_IronSource_iOS.framework in Frameworks */,
+				17EC3FCDB8EF988C01B23AA1 /* UnityMediationSDK in Frameworks */,
+				A389947FB6B513B7261BECC1 /* DIOSDK in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E43730E5CFB1E23B7CA1A776 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0D2D995D3B3D8CA56171787E /* Foundation.framework in Frameworks */,
+				C45292DAC8A61BF159D0FECD /* UnityMediationSDK in Frameworks */,
+				31CC539FD3AE346E99B2B365 /* DIOSDK-WithoutFBAudienceNetwork in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -71,18 +99,17 @@
 		66582F764638A4F5EDD9DB36 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				AAB0A4D980420ACA33C2E42D /* Pods_IronSource_iOS.framework */,
+				9D5BB1FF4825215D1F2748EF /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		9BCC9612BBE4445953BB4586 /* Pods */ = {
+		9D5BB1FF4825215D1F2748EF /* iOS */ = {
 			isa = PBXGroup;
 			children = (
-				B99E71EE09D94692C1C713BF /* Pods-IronSource_iOS.debug.xcconfig */,
-				93FC3FD529FF69BEB44C083E /* Pods-IronSource_iOS.release.xcconfig */,
+				755B06501B33559A67F86B65 /* Foundation.framework */,
 			);
-			path = Pods;
+			name = iOS;
 			sourceTree = "<group>";
 		};
 		DBBF60A92BAC626A00962F6D = {
@@ -91,7 +118,6 @@
 				DBBF60D42BAD7B3200962F6D /* DDIOAdapterIronSource */,
 				DBBF60B42BAC626A00962F6D /* IronSource_iOS */,
 				DBBF60B32BAC626A00962F6D /* Products */,
-				9BCC9612BBE4445953BB4586 /* Pods */,
 				66582F764638A4F5EDD9DB36 /* Frameworks */,
 			);
 			sourceTree = "<group>";
@@ -100,6 +126,7 @@
 			isa = PBXGroup;
 			children = (
 				DBBF60B22BAC626A00962F6D /* IronSource_iOS.app */,
+				D5D0B509BF5A491C6D8F40AC /* IronSource_iOS-NoFAN.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -146,22 +173,44 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		88FE6022D30D3CF286487ACE /* IronSource_iOS-NoFAN */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B1573BA2B5F08191C4F1D68 /* Build configuration list for PBXNativeTarget "IronSource_iOS-NoFAN" */;
+			buildPhases = (
+				488BF8D98C717E26CD138A88 /* Sources */,
+				E43730E5CFB1E23B7CA1A776 /* Frameworks */,
+				70BF93A83C4058DE2659CBEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "IronSource_iOS-NoFAN";
+			packageProductDependencies = (
+				DBEF3D082F5AB0FB51B06E54 /* UnityMediationSDK */,
+				AEC01EC738E7C8DA950D1281 /* DIOSDK-WithoutFBAudienceNetwork */,
+			);
+			productName = "IronSource_iOS-NoFAN";
+			productReference = D5D0B509BF5A491C6D8F40AC /* IronSource_iOS-NoFAN.app */;
+			productType = "com.apple.product-type.application";
+		};
 		DBBF60B12BAC626A00962F6D /* IronSource_iOS */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = DBBF60CB2BAC626C00962F6D /* Build configuration list for PBXNativeTarget "IronSource_iOS" */;
 			buildPhases = (
-				4B7764A992B18F01DE649F18 /* [CP] Check Pods Manifest.lock */,
 				DBBF60AE2BAC626A00962F6D /* Sources */,
 				DBBF60AF2BAC626A00962F6D /* Frameworks */,
 				DBBF60B02BAC626A00962F6D /* Resources */,
-				9BBE0770B4B18B815C2671C6 /* [CP] Embed Pods Frameworks */,
-				80BFEFBD59AE09C972760BCD /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = IronSource_iOS;
+			packageProductDependencies = (
+				B6D825A8346A6F88440F179C /* UnityMediationSDK */,
+				68E62B8DC6B2C6963FECBEBD /* DIOSDK */,
+			);
 			productName = IronSource_iOS;
 			productReference = DBBF60B22BAC626A00962F6D /* IronSource_iOS.app */;
 			productType = "com.apple.product-type.application";
@@ -189,16 +238,31 @@
 				Base,
 			);
 			mainGroup = DBBF60A92BAC626A00962F6D;
+			packageReferences = (
+				9E49D98AD8D3C0C4CDAA020E /* XCRemoteSwiftPackageReference "Unity-Mediation-iAds-Swift-Package" */,
+				5504052CE5D4211A141F3B89 /* XCRemoteSwiftPackageReference "DIOSDK" */,
+			);
 			productRefGroup = DBBF60B32BAC626A00962F6D /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				DBBF60B12BAC626A00962F6D /* IronSource_iOS */,
+				88FE6022D30D3CF286487ACE /* IronSource_iOS-NoFAN */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		70BF93A83C4058DE2659CBEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99F92604D3840660A1EF66F3 /* LaunchScreen.storyboard in Resources */,
+				C5DBCA3B0FBF90287218FDA4 /* Assets.xcassets in Resources */,
+				FB79617762033FE36C8186A8 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		DBBF60B02BAC626A00962F6D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -211,66 +275,25 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		4B7764A992B18F01DE649F18 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-IronSource_iOS-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		80BFEFBD59AE09C972760BCD /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-IronSource_iOS/Pods-IronSource_iOS-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-IronSource_iOS/Pods-IronSource_iOS-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-IronSource_iOS/Pods-IronSource_iOS-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		9BBE0770B4B18B815C2671C6 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-IronSource_iOS/Pods-IronSource_iOS-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-IronSource_iOS/Pods-IronSource_iOS-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-IronSource_iOS/Pods-IronSource_iOS-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
+		488BF8D98C717E26CD138A88 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				078757C7790DA19BEE27825E /* BannerAdDelegate.m in Sources */,
+				59A24EBD166919783BDD48D5 /* ViewController.m in Sources */,
+				96E316C0D1FEBE1EF292EC92 /* InterstitialAdDelegate.m in Sources */,
+				011FB5ECAFC545C5EB841930 /* ISDIOCustomInterstitial.m in Sources */,
+				42AA2C71F91024C000F5897D /* ISDIOCustomBanner.m in Sources */,
+				81F16AFDD6402576D5CB7E4D /* AppDelegate.m in Sources */,
+				0A76D04C07BC815E0CBC64F5 /* FeedViewController.m in Sources */,
+				B2E34248838ACD214913F8E0 /* main.m in Sources */,
+				BE70006A0EEDBDAAB18C7ECF /* SceneDelegate.m in Sources */,
+				F43A72ABD95B2012E9BCF733 /* ISDIOCustomAdapter.m in Sources */,
+				9863D4C8069C1B9A6D8DA21F /* ISDIOCustomRewardedVideo.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		DBBF60AE2BAC626A00962F6D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -311,6 +334,40 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
+		8FFC4C2F625F0491BB55CF68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 648K5S3J6U;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IronSource_iOS/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.DisplayIO.IronSource-iOS.nofan";
+				PRODUCT_MODULE_NAME = IronSource_iOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		DBBF60C92BAC626C00962F6D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -429,7 +486,6 @@
 		};
 		DBBF60CC2BAC626C00962F6D /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = B99E71EE09D94692C1C713BF /* Pods-IronSource_iOS.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -450,6 +506,10 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.DisplayIO.IronSource-iOS";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -459,7 +519,6 @@
 		};
 		DBBF60CD2BAC626C00962F6D /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 93FC3FD529FF69BEB44C083E /* Pods-IronSource_iOS.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -480,7 +539,45 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.DisplayIO.IronSource-iOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FE434EDFEF13A9C18286AC18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 648K5S3J6U;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IronSource_iOS/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.DisplayIO.IronSource-iOS.nofan";
+				PRODUCT_MODULE_NAME = IronSource_iOS;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -490,6 +587,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		3B1573BA2B5F08191C4F1D68 /* Build configuration list for PBXNativeTarget "IronSource_iOS-NoFAN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE434EDFEF13A9C18286AC18 /* Release */,
+				8FFC4C2F625F0491BB55CF68 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		DBBF60AD2BAC626A00962F6D /* Build configuration list for PBXProject "IronSource_iOS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -509,6 +615,48 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5504052CE5D4211A141F3B89 /* XCRemoteSwiftPackageReference "DIOSDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/displayio/DIOSDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.8.3;
+			};
+		};
+		9E49D98AD8D3C0C4CDAA020E /* XCRemoteSwiftPackageReference "Unity-Mediation-iAds-Swift-Package" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ironsource-mobile/Unity-Mediation-iAds-Swift-Package";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		68E62B8DC6B2C6963FECBEBD /* DIOSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5504052CE5D4211A141F3B89 /* XCRemoteSwiftPackageReference "DIOSDK" */;
+			productName = DIOSDK;
+		};
+		AEC01EC738E7C8DA950D1281 /* DIOSDK-WithoutFBAudienceNetwork */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5504052CE5D4211A141F3B89 /* XCRemoteSwiftPackageReference "DIOSDK" */;
+			productName = "DIOSDK-WithoutFBAudienceNetwork";
+		};
+		B6D825A8346A6F88440F179C /* UnityMediationSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9E49D98AD8D3C0C4CDAA020E /* XCRemoteSwiftPackageReference "Unity-Mediation-iAds-Swift-Package" */;
+			productName = UnityMediationSDK;
+		};
+		DBEF3D082F5AB0FB51B06E54 /* UnityMediationSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9E49D98AD8D3C0C4CDAA020E /* XCRemoteSwiftPackageReference "Unity-Mediation-iAds-Swift-Package" */;
+			productName = UnityMediationSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DBBF60AA2BAC626A00962F6D /* Project object */;
 }

@@ -2,6 +2,19 @@
 
 Display.io custom adapter for Unity LevelPlay (ironSource), iOS.
 
+## 4.8.3
+
+### Changed
+- Built against DIOSDK 4.8.3 and LevelPlay 9.8.0.
+- Rewarded accepts display creatives too. DIOSDK 4.8.3 reports completion for display interstitials when the close button countdown ends, so the reward is granted then.
+- Banner accepts only banner, infeed, interscroller and inline placements (it used to reject only interstitial and rewarded placements and let every other type through). An ad of an unexpected type is released and the load fails, instead of handing LevelPlay a view without a size.
+
+### Removed
+- Medium Rectangle placements. A 300x250 LevelPlay banner uses a Display.io infeed placement.
+
+### Test app
+- CocoaPods removed, dependencies come from Swift Package Manager. Two schemes: `IronSource_iOS` (DIOSDK with Meta Audience Network) and `IronSource_iOS-NoFAN` (DIOSDK-WithoutFBAudienceNetwork).
+
 ## 4.8.1
 
 ### Added

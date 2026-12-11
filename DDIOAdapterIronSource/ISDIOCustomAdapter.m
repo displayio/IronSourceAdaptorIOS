@@ -8,7 +8,7 @@
 #import "ISDIOCustomAdapter.h"
 #import <DIOSDK/DIOSDK.h>
 
-static NSString *const kDIOAdapterVersion = @"4.8.1";
+static NSString *const kDIOAdapterVersion = @"4.8.3";
 
 @implementation ISDIOCustomAdapter
 
